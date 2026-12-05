@@ -8,6 +8,7 @@ import project7 from "../assets/projects/project-7.png";
 import project8 from "../assets/projects/project-8.png";
 import project9 from "../assets/projects/project-9.png";
 import project10 from "../assets/projects/project-10.png";
+import project11 from "../assets/projects/project-11.png";
 
 // export const HERO_CONTENT = `Completed masters in Computer Science from University of Texas Arlington in May 2025. My focus area is in MERN stack, NextJs, Typescript but it doesn't mean I'm only aware about these Tech Stack. If your fundamentals are clear then learning and coding in other language shouldn't be a problem :) Looking for full-time, part-time or interships roles accross United States.`;
 
@@ -379,6 +380,21 @@ export const FRONTEND_PROJECTS = [
     ],
   },
   {
+    title: "Judgement Card Game",
+    link: "https://judgment-card-game.vercel.app/",
+    image: project11,
+    height: 500,
+    width: 350,
+    description:
+      "Built a Node.js WebSocket server supporting realtime 2–15 concurrent players, using ping/pong heartbeats to detect stalenections and automated cleanup of inactive game rooms to prevent resource leaks within 15 hours.",
+    technologies: ["React", "Web Sockets", "Codex", "Node.js"],
+    links: [
+      "https://github.com/NandishDPatel/Judgment-Card-Game",
+      "https://judgment-card-game.vercel.app/",
+    ], 
+  }
+  ,
+  {
     title: "Eshoppy Clothing Website",
     link: "https://eshoppy-website.vercel.app/",
     image: project3,
@@ -392,15 +408,15 @@ export const FRONTEND_PROJECTS = [
       "https://eshoppy-website.vercel.app/",
     ],
   },
-  {
-    title: "Digiwheels",
-    link: "https://www.figma.com/file/F7DCzEMGs17EA10IySuPza/HCI-Project?node-id=0%3A1",
-    image: project4,
-    height: 150,
-    width: 150,
-    description:
-      "Created a multi-functional iOS app using Figma, enabling users to access transport information, book appointments, and view essential documents like driver's licenses and vehicle registrations, enhancing user convenience and efficiency.",
-    technologies: ["Figma"],
-    links: ["https://github.com/NandishDPatel/HCI_Figma_DigiWheels"],
-  },
+  // {
+  //   title: "Digiwheels",
+  //   link: "https://www.figma.com/file/F7DCzEMGs17EA10IySuPza/HCI-Project?node-id=0%3A1",
+  //   image: project4,
+  //   height: 150,
+  //   width: 150,
+  //   description:
+  //     "Created a multi-functional iOS app using Figma, enabling users to access transport information, book appointments, and view essential documents like driver's licenses and vehicle registrations, enhancing user convenience and efficiency.",
+  //   technologies: ["Figma"],
+  //   links: ["https://github.com/NandishDPatel/HCI_Figma_DigiWheels"],
+  // },
 ];
